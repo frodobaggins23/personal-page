@@ -8,7 +8,6 @@
     },
     "scripts": {
         "dev": "vite",
-        "predev": "npm run locales:dev",
         "build": "tsc -b && vite build",
         "preview": "vite preview",
         "typecheck": "tsc -b",
@@ -19,9 +18,7 @@
         "test:run": "vitest run",
         "prepare": "husky",
         "lint:tailwind": "node scripts/lintTailwind.mjs",
-        "locales:key-validation": "node scripts/validateLocaleKeys.mjs",
-        "locales:production": "cp -r ./src/locales/production/*.* ./src/locales/ && echo \"Locales ready for production \"",
-        "locales:dev": "cp -r ./src/locales/local-boilerplate/*.* ./src/locales/ && echo \"Locales mocked for dev \""
+        "locales:key-validation": "node scripts/validateLocaleKeys.mjs"
     },
     "dependencies": {
         "@fontsource-variable/ubuntu-sans": "^5.3.0",

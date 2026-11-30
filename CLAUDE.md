@@ -36,13 +36,12 @@ src/
   pages/        one folder per route: mainPage, projectPage, privacyByDesignPage,
                 contrastReportPage, notFoundPage
                 (page-specific sections and subcomponents are nested in the page folder)
-  apis/         apiClient (generic GET /api/{env}/{slug}), endpoint wrappers (profileApi)
+  apis/         apiClient (generic GET /api/{env}/{slug}), endpoint wrappers (profileApi, localesApi)
   services/     localizationService (i18next setup), contrastReportService (WCAG math + CSS probing)
   hooks/        useLanguage, useTheme, useYearsOfPraxis, useDocumentTitle, useProfilePhoto
   utils/        pure helpers (calculateYearsOfPraxis, setLanguage, setColorTheme, numberToWords, ...)
-  config/       siteConfig (code constants), content (typed access to common.json), navigation,
+  config/       siteConfig (code constants), content (common content loaded at startup), navigation,
                 appEnv (VITE_APP_ENV, validated)
-  locales/      cs.json, en.json, common.json
   styles/       theme.css (the single source of design tokens)
   types/        shared types
 e2e/            Playwright smoke tests (smoke.spec.ts)
@@ -71,9 +70,13 @@ Path alias `@/` → `src/`. No barrel files. Named exports only. TDD is on.
 
 ### Content and i18n
 - ALL user-visible text lives in the locale files, including `aria-label`, `alt` and visually hidden
-  text. Nothing hard-coded in components.
+  text. Nothing hard-coded in components. The only exception is `loadErrorPage/loadErrorText.ts`,
+  shown when the locale files themselves could not be fetched.
+- The locale files are not bundled: `loadContent` fetches `GET /api/{env}/cs|en|common` before the
+  first render. Components read common content with `getCommonContent()` / `findProject()` /
+  `getProjectSlugs()`.
 - `cs.json` and `en.json` hold only text that differs between languages, strictly under
-  `shared` / `pages` / `other`. `common.json` (i18next namespace `common`, also imported directly via
+  `shared` / `pages` / `other`. `common.json` (not part of i18next; stored only in
   `src/config/content.ts`) holds everything identical in both languages: URLs, company names, stack
   tags, job years, project slugs / order / status / media, terminal output. Rule of thumb: same value
   in cs and en → `common.json`; a setting you flip in code → `src/config/siteConfig.ts`.
@@ -231,6 +234,8 @@ re-ask them.
   page renders, the navigation is clickable (desktop links, mobile menu, hash jumps), and every route
   opens (all four project pages, the contrast report, the 404 page). Runs at 1440 px and 390 px with
   the language pinned to `en`.
+- No API mocks: the suite builds with `VITE_APP_ENV=dev` and `vite preview` proxies `/api` to the
+  dev API on `http://localhost:3000`, which must be running.
 - Any uncaught page error or console error fails a test (an auto fixture), so a missing asset or a
   runtime exception shows up even if the page looks fine.
 - Queries use roles and accessible names, like the unit tests. Scope a query to its landmark when a

@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 import { ButtonLink } from '@/components/buttonLink/ButtonLink';
 import { SectionLabel } from '@/components/sectionHeading/SectionLabel';
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 
 const base = 'pages.mainPage.contact';
 
@@ -31,7 +31,7 @@ export function ContactSection() {
             <div className="flex flex-col gap-2.5 lg:flex-row lg:flex-wrap lg:gap-3">
                 <ButtonLink
                     variant="primary"
-                    href={commonContent.links.linkedin}
+                    href={getCommonContent().links.linkedin}
                     className="min-h-14 gap-2.5 rounded-btn px-5 text-base lg:min-h-15 lg:flex-[1_1_260px] lg:px-6 lg:text-[1.0625rem]"
                 >
                     {t(`${base}.linkedin`)}
@@ -39,7 +39,7 @@ export function ContactSection() {
                 </ButtonLink>
                 <ButtonLink
                     variant="secondary"
-                    href={commonContent.links.github}
+                    href={getCommonContent().links.github}
                     className="min-h-13 gap-2 rounded-btn lg:min-h-15 lg:flex-[1_1_160px] lg:px-6 lg:text-[1.0625rem]"
                 >
                     {t(`${base}.github`)}

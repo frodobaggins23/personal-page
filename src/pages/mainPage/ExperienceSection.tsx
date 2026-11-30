@@ -4,7 +4,7 @@ import { SectionHeading } from '@/components/sectionHeading/SectionHeading';
 import { Timeline } from '@/components/timeline/Timeline';
 import { TimelineItem } from '@/components/timeline/TimelineItem';
 import { TimelinePrequel } from '@/components/timeline/TimelinePrequel';
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 import { useYearsOfPraxis } from '@/hooks/useYearsOfPraxis';
 
 const base = 'pages.mainPage.experience';
@@ -12,7 +12,7 @@ const base = 'pages.mainPage.experience';
 export function ExperienceSection() {
     const { t } = useTranslation();
     const years = useYearsOfPraxis();
-    const { jobs, before } = commonContent.experience;
+    const { jobs, before } = getCommonContent().experience;
 
     return (
         <section

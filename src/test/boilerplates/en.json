@@ -1,0 +1,499 @@
+{
+    "shared": {
+        "navigation": {
+            "ariaLabel": "Main",
+            "skipToContent": "Skip to content",
+            "homeLabel": "Franta, home",
+            "items": {
+                "experience": "Experience",
+                "projects": "Projects",
+                "about": "About me",
+                "contact": "Contact"
+            },
+            "menu": {
+                "open": "Open menu",
+                "close": "Close menu"
+            },
+            "languageLabel": "Language",
+            "themeLabel": "Theme",
+            "themeDark": "Dark",
+            "themeLight": "Light",
+            "switchToLight": "Switch to light theme",
+            "switchToDark": "Switch to dark theme",
+            "allProjects": "All projects",
+            "backToHome": "Back to home",
+            "home": "Home"
+        },
+        "components": {
+            "footer": {
+                "builtWith": "Built with React + TypeScript. Runs on Ubuntu, which I manage myself.",
+                "accessibilityReport": "Accessibility: color contrast report (WCAG 2.2)",
+                "copyright": "© {{year}} Franta Novák"
+            },
+            "projectCard": {
+                "readMore": "More",
+                "readMoreAbout": "about {{title}}"
+            },
+            "overlay": {
+                "close": "Close"
+            },
+            "timeline": {
+                "stackLabel": "Technologies"
+            }
+        }
+    },
+    "pages": {
+        "mainPage": {
+            "hero": {
+                "prompt": "whoami",
+                "promptOutput": "frontend developer · React",
+                "role": "Franta Novák · frontend developer · Brno",
+                "titleLine2": "with React.",
+                "subtitle": "Now heading beyond the browser.",
+                "lead": "React is my foundation. With AI agents as teammates, I'm moving into backend and Linux faster than I could manage on my own.",
+                "availability": {
+                    "openToWork": "Open to new opportunities"
+                },
+                "cta": "Get in touch",
+                "stackLabel": "Main technologies",
+                "titleLine1_one": "year",
+                "titleLine1_few": "years",
+                "titleLine1_other": "years"
+            },
+            "experience": {
+                "label": "01 / Experience",
+                "now": "present",
+                "jobs": {
+                    "job-3": {
+                        "role": "Mid-level Frontend Developer",
+                        "summary": "Developer on the React platform team"
+                    },
+                    "job-2": {
+                        "role": "Frontend developer",
+                        "summary": "Development of an IoT sensor management application"
+                    },
+                    "job-1": {
+                        "role": "Frontend developer",
+                        "summary": "Managing websites, later working in one of the product teams"
+                    }
+                },
+                "before": {
+                    "period": "Before {{year}}",
+                    "title": "Online marketing",
+                    "summary": "Analytics, e-mail campaigns, campaign coordination and independent project leadership.",
+                    "link": "More in the About section"
+                },
+                "title_one": "{{yearsWord, capitalize}} year of getting code to production.",
+                "title_few": "{{yearsWord, capitalize}} years of getting code to production.",
+                "title_other": "{{yearsWord, capitalize}} years of getting code to production."
+            },
+            "projects": {
+                "label": "02 / Projects",
+                "title": "What I build outside of work.",
+                "intro": "Unfortunately, I can't share my work projects. These ones are mine, so feel free to look into the code.",
+                "perimeter": {
+                    "groupLabel": "Privacy and security across all projects",
+                    "label": "privacy and security",
+                    "scope": "· across all projects",
+                    "scopeLong": "· across all projects, including this website",
+                    "linkTitle": "How I develop with privacy in mind",
+                    "linkSubtitle": "All projects above and this website.",
+                    "body": "Privacy and security aren't a standalone project. They're my preference, built into everything I do."
+                }
+            },
+            "about": {
+                "label": "03 / About me",
+                "title": "Before I started coding, I was a marketer.",
+                "body": "I started out in online marketing: Google Analytics, e-mail campaigns, launch coordination and independent project leadership. I still carry these skills with me. That's why I often ask <em>\"how will we measure this?\"</em> or <em>\"will this be clear to the customer?\"</em> before opening my editor. I'm not a nerd who just sits behind a computer, but I get along with product managers, analysts and UX designers alike.",
+                "facts": {
+                    "linux": {
+                        "label": "Linux",
+                        "value": "I've been using Ubuntu as my main system for many years. I keep improving my skills with the terminal and in understanding all kinds of advanced Linux concepts. I write my own cron jobs, play around with settings, and try to use Linux with an emphasis on security."
+                    },
+                    "learning": {
+                        "label": "Learning",
+                        "value": "So far I've been developing mostly in React, but I'd like to move further, beyond the browser. My first goal, which I'm working on now, is mastering Python. It's a kind of stepping stone towards backend development and beyond..."
+                    },
+                    "offTheClock": {
+                        "label": "Off the clock",
+                        "value": "I love wandering through forests. Years ago, I walked all the way to Santiago de Compostela."
+                    },
+                    "languages": {
+                        "label": "Languages",
+                        "value": "Czech (native speaker), English (C1)"
+                    }
+                },
+                "photo": {
+                    "placeholderLabel": "[PHOTO]",
+                    "alt": "Photo of Franta",
+                    "caption": "That's me, nice to meet you.",
+                    "enlarge": "Enlarge photo",
+                    "dialogLabel": "Photo of Franta"
+                }
+            },
+            "contact": {
+                "label": "04 / Contact",
+                "title": "Let's talk.",
+                "body": "I live in Brno. I prefer a hybrid or fully remote role.",
+                "linkedin": "Message me on LinkedIn",
+                "github": "GitHub"
+            }
+        },
+        "projectPage": {
+            "labels": {
+                "fields": {
+                    "type": "Type",
+                    "status": "Status",
+                    "stack": "Technologies",
+                    "links": "Links"
+                },
+                "links": {
+                    "demo": "Live demo",
+                    "source": "Source code"
+                },
+                "status": {
+                    "inProgress": "Work in progress",
+                    "done": "Done"
+                },
+                "sections": {
+                    "whatItIs": "What it is",
+                    "focus": "What I focused on",
+                    "inUse": "How it's used today",
+                    "whoDidWhat": "Who did what",
+                    "learned": "What I learned"
+                },
+                "roles": {
+                    "ai": "AI",
+                    "me": "Me"
+                },
+                "screens": "Screenshots",
+                "moreProjects": "More projects",
+                "next": "Next · {{current}} / {{total}}",
+                "backToProjects": "Back to all projects"
+            },
+            "projects": {
+                "moje-hory": {
+                    "card": {
+                        "kind": "01 · Angular application",
+                        "title": "Moje Hory",
+                        "summary": "A diary of hikes to all kinds of hills in the Czech Republic, with GPS trails, galleries and statistics. My first bigger project, where I tried out Angular.",
+                        "mediaLabel": "Screenshot: the Moje Hory app",
+                        "mediaCaption": "Moje Hory - Angular"
+                    },
+                    "detail": {
+                        "prompt": "cat moje-hory",
+                        "lead": "A diary of hikes to the hills of the Czech Republic and my first Angular app",
+                        "type": "Personal project, solo",
+                        "whatItIs": "A diary of my hikes: photo galleries, GPS trails and yearly statistics.",
+                        "focus": "Understanding the basics of working with Angular. I discovered how signals and observables are used for state management and async operations. The core of the app is an interactive map, thanks to which I learned to master the Leaflet library.",
+                        "inUse": "I record my hikes in it. I was most active in 2025 so far.",
+                        "ai": "Most of the code was written by Claude based on my specifications. It also helped a lot with the visual design and wireframes.",
+                        "me": "Architecture, design system and rules for agents. Refactoring key features based on how I actually used the app.",
+                        "learned": [
+                            "Plenty of interesting things about Angular.",
+                            "I refactored the photo gallery several times. What mattered most to me was building it with as much regard for the privacy of my data as possible. In the end, I iterated my way to a solution using hashed files on the server."
+                        ],
+                        "screens": [
+                            {
+                                "caption": "Main map with mountain details",
+                                "label": "Screenshot: Main map with mountain details"
+                            },
+                            {
+                                "caption": "Mountain detail",
+                                "label": "Screenshot: Mountain detail"
+                            },
+                            {
+                                "caption": "Yearly statistics",
+                                "label": "Screenshot: Yearly statistics"
+                            }
+                        ]
+                    }
+                },
+                "self-hosted": {
+                    "card": {
+                        "kind": "02 · Infrastructure",
+                        "title": "This website on my own server",
+                        "summary": "No Vercel, no magic. An Ubuntu VPS that I set up and manage myself, from SSH hardening to TLS certificate renewal.",
+                        "mediaLabel": "Terminal output: nginx status and server uptime"
+                    },
+                    "detail": {
+                        "prompt": "cat self-hosted",
+                        "lead": "I don't want to be just a frontend developer; I want to understand the whole process of building a website end to end. At the same time, I want full control over my server and to learn from it about managing processes and users in a Unix environment.",
+                        "type": "DevOps",
+                        "whatItIs": "Instead of simple deployment via Vercel or shared hosting managed by a provider, I chose my own private server",
+                        "focus": "Mastering the basics of deploying to a VPS with an emphasis on cybersecurity best practices",
+                        "inUse": "If you're reading this website, it means I'm still using the VPS",
+                        "ai": "AI was my tutor and guided me through the whole process.",
+                        "me": "Every step I took with AI, I then tried to redo on my own. ",
+                        "learned": [
+                            "It's easier than it looks at first glance",
+                            "The devil is in the details — I always try to think about which doors I have to leave open and which are better kept shut (e.g. disabling root login entirely, whitelisting only ports 80 and 443, banning bot traffic)",
+                            "I enjoy it!"
+                        ],
+                        "screens": [
+                            {
+                                "caption": "[SCREEN · 1]",
+                                "label": "Placeholder screenshot: first screen"
+                            },
+                            {
+                                "caption": "[SCREEN · 2]",
+                                "label": "Placeholder screenshot: second screen"
+                            },
+                            {
+                                "caption": "[SCREEN · 3]",
+                                "label": "Placeholder screenshot: third screen"
+                            }
+                        ]
+                    }
+                },
+                "agent-rules": {
+                    "card": {
+                        "kind": "03 · Workflow",
+                        "title": "Rules for AI agents",
+                        "summary": "How I keep Claude Code and GitHub Copilot on a leash.",
+                        "mediaLabel": "Repository folder tree with rules for agents"
+                    },
+                    "detail": {
+                        "prompt": "cat agent-rules",
+                        "lead": "I don't want to give LLM tools free rein. Whenever possible, I run them in sandbox mode.",
+                        "type": "AI DevOps",
+                        "whatItIs": "A set of rules, instructions and hooks that restrict what AI agents are allowed to do.",
+                        "focus": "The main goal is to prevent prompt-injection attacks and to make sure that LLM models running in the cloud can't log my personal files, or get into parts of my system where they have no business.",
+                        "inUse": "Far from done. It's a living project and I'm learning as I go",
+                        "ai": "AI advised me on how to translate my ideas into concrete configuration items",
+                        "me": "I configured and manually tested whether the setup worked as intended",
+                        "learned": [
+                            "It's hard to strike a compromise between security and functionality. Rules that are too tight turned the AI tools into toothless clickers.",
+                            "Some of my assumptions about what counts as a secure setup were torn to pieces by AI during our consultations. Often I lacked the imagination of how a specific restriction could be bypassed.",
+                            "My current setup is merely the minimum, which I want to expand further"
+                        ],
+                        "screens": [
+                            {
+                                "caption": "[SCREEN · 1]",
+                                "label": "Placeholder screenshot: first screen"
+                            },
+                            {
+                                "caption": "[SCREEN · 2]",
+                                "label": "Placeholder screenshot: second screen"
+                            },
+                            {
+                                "caption": "[SCREEN · 3]",
+                                "label": "Placeholder screenshot: third screen"
+                            }
+                        ]
+                    }
+                },
+                "three-glasses": {
+                    "card": {
+                        "kind": "04 · Concept · Product design",
+                        "title": "Three Glasses",
+                        "summary": "A concept for a to-do app where your workload is marbles in a jar. You'll see it's full before you nod to another task.",
+                        "mediaLabel": "Screenshot: Three Glasses",
+                        "mediaCaption": "Screenshot: Three Glasses"
+                    },
+                    "detail": {
+                        "prompt": "cat three-glasses",
+                        "lead": "A slightly different take on a to-do app",
+                        "type": "Concept",
+                        "whatItIs": "A simple app that I'm currently testing on myself",
+                        "focus": "The idea for this basically \"inside-out to-do app\" came to me during a trip to the countryside. I wanted to verify whether it would actually work.",
+                        "inUse": "I use it every day. I mainly record tasks in it that don't have a specific deadline.",
+                        "ai": "Heavy lifting - the visual prototype, wireframes and design. Then practically the entire implementation of the code from A to Z.",
+                        "me": "I use it, test it, extend it.",
+                        "learned": [
+                            "Claude can cover the entire flow really well - from the idea, through design, to implementation in code"
+                        ],
+                        "screens": [
+                            {
+                                "caption": "[SCREEN · 1]",
+                                "label": "Placeholder screenshot: first screen"
+                            },
+                            {
+                                "caption": "[SCREEN · 2]",
+                                "label": "Placeholder screenshot: second screen"
+                            },
+                            {
+                                "caption": "[SCREEN · 3]",
+                                "label": "Placeholder screenshot: third screen"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "privacyByDesignPage": {
+            "label": "privacy and security · across all projects",
+            "title": "Privacy and security",
+            "lead": "It's not a standalone project. It's a habit that shapes how I build each one.",
+            "whereLabel": "Where it shows up",
+            "protects": "Protects: {{what}}",
+            "items": {
+                "moje-hory": {
+                    "title": "Moje Hory",
+                    "what": "My hiking photos",
+                    "body": "Photos are stored on the server only in encrypted form. I build the site locally and they are decrypted in the browser only after entering a passphrase that only I know. The originals never sit in the cloud."
+                },
+                "self-hosted": {
+                    "title": "Server",
+                    "what": "The server itself",
+                    "body": "I designed the security baseline of the VPS myself. Only SSH keys, a firewall, automatic updates, TLS. Nothing runs that doesn't need to."
+                },
+                "agent-rules": {
+                    "title": "AI agent work",
+                    "what": "Files on my computer and service keys",
+                    "body": "My agents run in a sandbox. They have no access to anything they don't strictly need. Sometimes I trade a bit of comfort for greater safety of my data."
+                },
+                "this-website": {
+                    "title": "Content of this website",
+                    "what": "My personal data",
+                    "body": "The agents that built and maintain this website have no access to the localization keys. So they can't see the real content, only boilerplate. The actual copy lives in a private repo and is consumed via an API."
+                }
+            },
+            "tradeoff": {
+                "label": "Trade-off",
+                "title": "It's slower. It's worth it.",
+                "costLabel": "What it costs",
+                "costs": [
+                    "An extra step in the build",
+                    "A passphrase to remember",
+                    "Features I leave out"
+                ],
+                "getLabel": "What I gain",
+                "gets": [
+                    "Data under my control",
+                    "Less that can leak",
+                    "Something new to learn every time"
+                ]
+            }
+        },
+        "contrastReportPage": {
+            "prompt": "contrast-check --standard wcag22",
+            "title": "Color contrast report",
+            "lead": "All text and color pairs on this website, in both themes, measured according to WCAG 2.2, the current W3C recommendation. Goal: level AA everywhere, AAA everywhere the design allows it.",
+            "summary": {
+                "pairsChecked": "Pairs checked",
+                "passAA": "Pass AA",
+                "passAAA": "Pass AAA",
+                "checkedOn": "Checked {{date}} · decorative borders are excluded from the totals"
+            },
+            "thresholds": {
+                "title": "Thresholds",
+                "caption": "Minimum contrast ratios by type of content",
+                "columns": {
+                    "content": "Content",
+                    "criterion": "Criterion",
+                    "aa": "AA",
+                    "aaa": "AAA"
+                },
+                "criterion": "SC {{criterion}}",
+                "notApplicable": "n/a",
+                "rows": {
+                    "text": {
+                        "label": "Regular text"
+                    },
+                    "large": {
+                        "label": "Large text",
+                        "hint": "≥ 24 px, or ≥ 18.66 px bold"
+                    },
+                    "ui": {
+                        "label": "Icons, interface elements"
+                    }
+                }
+            },
+            "verdict": {
+                "title": "Conclusion",
+                "aaAllPass": "All pairs meet level AA.",
+                "aaSomeFail": "Not all pairs meet level AA.",
+                "bodyAllAaa": "All main text and paragraphs also meet AAA in both themes.",
+                "bodyNotAllAaa": "Not all main text and paragraphs meet AAA yet.",
+                "missesAaa": "Falling short of AAA: {{list}}."
+            },
+            "pairs": {
+                "title": "All pairs",
+                "caption": "Color pairs in the \"{{theme}}\" theme and their contrast ratios",
+                "themeOption": "{{name}} · {{count}}",
+                "darkTheme": "Dark theme",
+                "lightTheme": "Light theme",
+                "columns": {
+                    "sample": "Sample",
+                    "usage": "Where it's used",
+                    "colors": "Colors",
+                    "type": "Type",
+                    "ratio": "Ratio",
+                    "aa": "AA",
+                    "aaa": "AAA"
+                },
+                "colors": "{{foreground}} on {{background}}",
+                "kinds": {
+                    "text": "Regular text",
+                    "large": "Large text",
+                    "ui": "Icon / interface element",
+                    "decorative": "Decorative"
+                },
+                "badges": {
+                    "pass": "Pass",
+                    "fail": "Fail",
+                    "notMet": "Not met",
+                    "decorative": "Decorative",
+                    "notApplicable": "n/a",
+                    "levelPass": "{{level}} pass",
+                    "levelFail": "{{level}} fail",
+                    "levelNotMet": "{{level}} not met",
+                    "decorativeNotRequired": "Decorative · not required"
+                },
+                "usage": {
+                    "bodyText": "Main text",
+                    "bodyTextOnCards": "Main text on cards",
+                    "buttonLabelsInCards": "Button labels on cards",
+                    "secondaryText": "Secondary text",
+                    "secondaryTextOnCards": "Secondary text on cards",
+                    "stackChips": "Technology chips",
+                    "metaLabels": "Dates and meta labels",
+                    "metaLabelsOnCards": "Meta labels on cards",
+                    "placeholderLabels": "Placeholder image labels",
+                    "sectionLabels": "Section labels, prompt",
+                    "promptInTerminal": "Prompt in terminal blocks",
+                    "pathInPrompt": "Path in prompt",
+                    "pathInTerminal": "Path in terminal blocks",
+                    "terminalText": "Terminal text",
+                    "terminalSecondary": "Secondary text in terminal",
+                    "primaryButtonLabel": "Primary button labels",
+                    "activeLanguageToggle": "Active language switch",
+                    "heroNumeral": "Large numeral in the hero",
+                    "arrowIcons": "Arrow icons in buttons",
+                    "openToWorkDot": "Availability dot",
+                    "statusDot": "Status dot (project)",
+                    "borders": "Borders and separators",
+                    "cardBorders": "Card borders",
+                    "insetText": "Text in inset panels",
+                    "insetSecondary": "Secondary text in inset panels",
+                    "roleAi": "\"AI\" labels in inset panels",
+                    "roleMe": "\"Me\" labels in inset panels",
+                    "perimeter": "Privacy and security border (dashed)"
+                }
+            },
+            "footer": "Ratios are computed using the relative luminance formula from WCAG 2.2."
+        },
+        "notFoundPage": {
+            "title": "Page not found",
+            "body": "There's nothing at this address. The page may have moved, or the link may have a typo.",
+            "home": "Back to home"
+        }
+    },
+    "other": {
+        "meta": {
+            "title_one": "Franta · {{yearsWord}} year with React",
+            "title_few": "Franta · {{yearsWord}} years with React",
+            "title_other": "Franta · {{yearsWord}} years with React",
+            "description_one": "Frontend developer from Brno. {{yearsWord, capitalize}} year with React, now beyond the browser too.",
+            "description_few": "Frontend developer from Brno. {{yearsWord, capitalize}} years with React, now beyond the browser too.",
+            "description_other": "Frontend developer from Brno. {{yearsWord, capitalize}} years with React, now beyond the browser too."
+        },
+        "titles": {
+            "project": "{{title}} · Franta",
+            "contrastReport": "Color contrast report · Franta",
+            "notFound": "Page not found · Franta",
+            "privacyByDesign": "Privacy and security · Franta"
+        }
+    }
+}

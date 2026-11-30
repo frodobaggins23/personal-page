@@ -9,4 +9,3 @@ coverage
 test-results
 *.local
 !.claude/settings.local.json
-src/locales/

@@ -6,7 +6,7 @@ import { Container } from '@/components/container/Container';
 import { ProjectHero } from '@/components/projectHero/ProjectHero';
 import { ProjectOverview } from '@/components/projectOverview/ProjectOverview';
 import { ProjectScreens } from '@/components/projectScreens/ProjectScreens';
-import { commonContent, findProject } from '@/config/content';
+import { findProject, getCommonContent } from '@/config/content';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { NotFoundPage } from '@/pages/notFoundPage/NotFoundPage';
 import { NextProjectNav } from '@/pages/projectPage/NextProjectNav';
@@ -21,7 +21,7 @@ export function ProjectPage() {
 
 function ProjectContent({ slug }: { slug: string }) {
     const { t } = useTranslation();
-    const { projects } = commonContent;
+    const { projects } = getCommonContent();
     const index = projects.findIndex((project) => project.slug === slug);
     const project = projects[index];
     const next = projects[(index + 1) % projects.length];
@@ -50,8 +50,8 @@ function ProjectContent({ slug }: { slug: string }) {
             <ProjectHero
                 titleId="project-title"
                 prompt={{
-                    user: commonContent.brand.promptUser,
-                    path: commonContent.brand.projectsPath,
+                    user: getCommonContent().brand.promptUser,
+                    path: getCommonContent().brand.projectsPath,
                     command: t(`${detail}.prompt`),
                 }}
                 title={title}

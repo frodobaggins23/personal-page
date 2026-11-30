@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 import { useLanguage } from '@/hooks/useLanguage';
 import type { Language } from '@/utils/setLanguage';
 
@@ -17,7 +17,7 @@ export function LangSwitch() {
             className="flex gap-0.5 rounded-full border border-line p-0.75 font-mono text-label"
         >
             {languages.map((code) => {
-                const { label, name } = commonContent.languages[code];
+                const { label, name } = getCommonContent().languages[code];
                 const isActive = code === language;
                 return (
                     <button

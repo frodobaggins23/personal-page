@@ -5,7 +5,7 @@ import { ButtonLink } from '@/components/buttonLink/ButtonLink';
 import { Prompt } from '@/components/prompt/Prompt';
 import { StatusBadge } from '@/components/statusBadge/StatusBadge';
 import { TagList } from '@/components/tagList/TagList';
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 import { IS_OPEN_TO_WORK } from '@/config/siteConfig';
 import { useYearsOfPraxis } from '@/hooks/useYearsOfPraxis';
 
@@ -22,7 +22,7 @@ export function HeroSection() {
         >
             <div className="flex flex-col gap-6 lg:gap-9 lg:self-center">
                 <Prompt
-                    user={commonContent.brand.promptUser}
+                    user={getCommonContent().brand.promptUser}
                     path="~"
                     command={t(`${base}.prompt`)}
                     output={t(`${base}.promptOutput`)}
@@ -76,7 +76,7 @@ export function HeroSection() {
                     />
                 </ButtonLink>
                 <TagList
-                    items={commonContent.hero.stack}
+                    items={getCommonContent().hero.stack}
                     label={t(`${base}.stackLabel`)}
                     size="md"
                 />

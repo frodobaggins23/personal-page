@@ -1,7 +1,7 @@
 import { screen, within } from '@testing-library/react';
 import i18n from 'i18next';
 
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 import { PrivacyByDesignPage } from '@/pages/privacyByDesignPage/PrivacyByDesignPage';
 import { renderWithProviders } from '@/test/renderWithProviders';
 
@@ -35,7 +35,7 @@ describe('PrivacyByDesignPage', () => {
         const t = i18n.getFixedT('en');
 
         const where = within(screen.getByRole('region', { name: t(`${base}.whereLabel`) }));
-        const { items } = commonContent.privacyByDesign;
+        const { items } = getCommonContent().privacyByDesign;
         expect(where.getAllByRole('listitem')).toHaveLength(items.length);
         expect(where.queryAllByRole('link').map((link) => link.getAttribute('href'))).toEqual(
             items.flatMap((item) => (item.projectSlug ? [`/projects/${item.projectSlug}`] : [])),
@@ -67,7 +67,7 @@ describe('PrivacyByDesignPage', () => {
     it('renders in Czech', () => {
         renderWithProviders(<PrivacyByDesignPage />, { route, language: 'cs' });
         const t = i18n.getFixedT('cs');
-        const [firstItem] = commonContent.privacyByDesign.items;
+        const [firstItem] = getCommonContent().privacyByDesign.items;
 
         expect(
             screen.getByRole('heading', { level: 1, name: t(`${base}.title`) }),

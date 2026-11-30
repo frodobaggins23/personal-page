@@ -6,7 +6,8 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 
 import { App } from '@/App';
-import { initLocalization } from '@/services/localizationService';
+import { LoadErrorPage } from '@/pages/loadErrorPage/LoadErrorPage';
+import { loadContent } from '@/services/contentLoader';
 import { readSavedLanguage, resolveLanguage } from '@/utils/setLanguage';
 
 function getStorage(): Storage | null {
@@ -24,16 +25,32 @@ const language = resolveLanguage({
 });
 
 // Detected language is applied but not persisted: only an explicit switch is remembered.
-initLocalization(language);
 document.documentElement.lang = language;
 
-const root = document.getElementById('root');
-if (!root) {
+const rootElement = document.getElementById('root');
+if (!rootElement) {
     throw new Error('Missing #root element.');
 }
+const root = createRoot(rootElement);
 
-createRoot(root).render(
-    <StrictMode>
-        <App />
-    </StrictMode>,
-);
+// The text comes from the API, so nothing renders until it has loaded (or failed to).
+function start(): void {
+    loadContent(language).then(
+        () =>
+            root.render(
+                <StrictMode>
+                    <App />
+                </StrictMode>,
+            ),
+        (error: unknown) => {
+            console.error('Content could not be loaded.', error);
+            root.render(
+                <StrictMode>
+                    <LoadErrorPage language={language} onRetry={start} />
+                </StrictMode>,
+            );
+        },
+    );
+}
+
+start();

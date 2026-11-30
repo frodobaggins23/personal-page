@@ -1,0 +1,205 @@
+{
+    "brand": {
+        "handle": "Franta",
+        "promptUser": "Franta.Novák@Brno",
+        "projectsPath": "~/projects"
+    },
+    "languages": {
+        "cs": {
+            "label": "CZ",
+            "name": "Čeština"
+        },
+        "en": {
+            "label": "EN",
+            "name": "English"
+        }
+    },
+    "links": {
+        "linkedin": "https://www.linkedin.com/in/frantan/",
+        "github": "https://github.com/frodobaggins23"
+    },
+    "hero": {
+        "stack": [
+            "React",
+            "Angular",
+            "Javascript",
+            "HTML & CSS",
+            "TypeScript",
+            "Express",
+            "Vite",
+            "Linux",
+            "Claude Code · Copilot"
+        ]
+    },
+    "experience": {
+        "jobs": [
+            {
+                "id": "job-3",
+                "company": "Rohlík",
+                "url": "https://rohlik.cz",
+                "from": "2024",
+                "to": null,
+                "stack": [
+                    "React",
+                    "TypeScript",
+                    "Vite",
+                    "Vitest",
+                    "Tanstack Query",
+                    "Cypress",
+                    "Playwright",
+                    "Github",
+                    "Dev containers"
+                ]
+            },
+            {
+                "id": "job-2",
+                "company": "Kofola",
+                "url": "https://kofola.cz",
+                "from": "2022",
+                "to": "2024",
+                "stack": ["React", "TypeScript", "Webpack", "Open Layers maps", "Jest", "Gitlab"]
+            },
+            {
+                "id": "job-1",
+                "company": "Kosik",
+                "url": "https://www.kosik.cz",
+                "from": "2019",
+                "to": "2022",
+                "stack": ["React", "NextJs", "Jest", "Express", "Redux"]
+            }
+        ],
+        "before": {
+            "year": "2019"
+        }
+    },
+    "projects": [
+        {
+            "slug": "moje-hory",
+            "status": "done",
+            "stack": ["Angular", "TypeScript", "SCSS", "Leaflet"],
+            "links": {
+                "demo": "https://ng-hory.vercel.app/",
+                "source": "https://github.com/frodobaggins23/ng-hory"
+            },
+            "media": {
+                "kind": "image",
+                "thumb": "/images/projects/moje_hory_thumb.webp"
+            },
+            "screens": [
+                "/images/projects/moje_hory_01.webp",
+                "/images/projects/moje_hory_02.webp",
+                "/images/projects/moje_hory_03.webp"
+            ]
+        },
+        {
+            "slug": "self-hosted",
+            "status": "inProgress",
+            "stack": ["Ubuntu", "nginx", "ssh"],
+            "links": {},
+            "media": {
+                "kind": "terminal",
+                "tone": "default",
+                "lines": [
+                    {
+                        "type": "prompt",
+                        "user": "franta@brno",
+                        "path": "~",
+                        "command": "systemctl is-active nginx"
+                    },
+                    {
+                        "type": "text",
+                        "text": "active"
+                    },
+                    {
+                        "type": "prompt",
+                        "user": "franta@brno",
+                        "path": "~",
+                        "command": "uptime -p"
+                    },
+                    {
+                        "type": "text",
+                        "text": "up 3 weeks, 5 days"
+                    },
+                    {
+                        "type": "prompt",
+                        "user": "franta@brno",
+                        "path": "~",
+                        "command": "",
+                        "hasCursor": true,
+                        "isDesktopOnly": true
+                    }
+                ]
+            }
+        },
+        {
+            "slug": "agent-rules",
+            "status": "inProgress",
+            "stack": ["Claude", "Claude Code", "Github Copilot"],
+            "links": {
+                "source": "https://github.com/frodobaggins23/agent-rules-and-guidelines"
+            },
+            "media": {
+                "kind": "terminal",
+                "tone": "muted",
+                "lines": [
+                    {
+                        "type": "text",
+                        "text": "agent-rules-and-guidelines/"
+                    },
+                    {
+                        "type": "text",
+                        "text": "├── CLAUDE.md"
+                    },
+                    {
+                        "type": "text",
+                        "text": "├── copilot-instructions.md"
+                    },
+                    {
+                        "type": "tree",
+                        "prefix": "└── ",
+                        "highlight": "skills/",
+                        "suffix": "react-scaffold/"
+                    }
+                ]
+            }
+        },
+        {
+            "slug": "three-glasses",
+            "status": "inProgress",
+            "stack": ["React", "TypeScript", "Vite"],
+            "links": {
+                "demo": "https://three-glasses-todo.vercel.app",
+                "source": "https://github.com/frodobaggins23/three-glasses-todo"
+            },
+            "media": {
+                "kind": "image",
+                "thumb": "/images/projects/three_glasses_thumb.webp"
+            },
+            "screens": [
+                "/images/projects/three_glasses_01.webp",
+                "/images/projects/three_glasses_02.webp",
+                "/images/projects/three_glasses_03.webp"
+            ]
+        }
+    ],
+    "privacyByDesign": {
+        "prompt": "echo \"privacy\" > is-important.conf",
+        "items": [
+            {
+                "id": "moje-hory",
+                "projectSlug": "moje-hory"
+            },
+            {
+                "id": "self-hosted",
+                "projectSlug": "self-hosted"
+            },
+            {
+                "id": "agent-rules",
+                "projectSlug": "agent-rules"
+            },
+            {
+                "id": "this-website"
+            }
+        ]
+    }
+}

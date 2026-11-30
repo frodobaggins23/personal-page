@@ -5,7 +5,7 @@ import { Link } from 'react-router';
 
 import { Container } from '@/components/container/Container';
 import { Prompt } from '@/components/prompt/Prompt';
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { PairsSection } from '@/pages/contrastReportPage/PairsSection';
 import { SummaryStats } from '@/pages/contrastReportPage/SummaryStats';
@@ -48,7 +48,7 @@ export function ContrastReportPage() {
             >
                 <div className="flex min-w-0 flex-col gap-4 lg:flex-[999_1_520px] lg:gap-5 lg:self-center">
                     <Prompt
-                        user={commonContent.brand.promptUser}
+                        user={getCommonContent().brand.promptUser}
                         path="~"
                         command={t(`${base}.prompt`)}
                         className="text-fg-muted lg:hidden"

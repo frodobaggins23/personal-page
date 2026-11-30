@@ -2,12 +2,12 @@ import { screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 
 import { LangSwitch } from '@/components/langSwitch/LangSwitch';
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 import { renderWithProviders } from '@/test/renderWithProviders';
 
 // Names are read from the locale files, so the tests survive copy changes.
-const czechName = commonContent.languages.cs.name;
-const englishName = commonContent.languages.en.name;
+const czechName = getCommonContent().languages.cs.name;
+const englishName = getCommonContent().languages.en.name;
 
 describe('LangSwitch', () => {
     afterEach(() => {

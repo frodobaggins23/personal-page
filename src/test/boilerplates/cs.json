@@ -1,0 +1,499 @@
+{
+    "shared": {
+        "navigation": {
+            "ariaLabel": "Hlavní",
+            "skipToContent": "Přeskočit na obsah",
+            "homeLabel": "Franta, úvod",
+            "items": {
+                "experience": "Praxe",
+                "projects": "Projekty",
+                "about": "O mně",
+                "contact": "Kontakt"
+            },
+            "menu": {
+                "open": "Otevřít menu",
+                "close": "Zavřít menu"
+            },
+            "languageLabel": "Jazyk",
+            "themeLabel": "Vzhled",
+            "themeDark": "Tmavý",
+            "themeLight": "Světlý",
+            "switchToLight": "Přepnout na světlý vzhled",
+            "switchToDark": "Přepnout na tmavý vzhled",
+            "allProjects": "Všechny projekty",
+            "backToHome": "Zpět na úvod",
+            "home": "Úvod"
+        },
+        "components": {
+            "footer": {
+                "builtWith": "Postaveno v Reactu + TypeScriptu. Běží na Ubuntu, které spravuju sám.",
+                "accessibilityReport": "Přístupnost: report kontrastu barev (WCAG 2.2)",
+                "copyright": "© {{year}} Franta Novák"
+            },
+            "projectCard": {
+                "readMore": "Více",
+                "readMoreAbout": "o projektu {{title}}"
+            },
+            "overlay": {
+                "close": "Zavřít"
+            },
+            "timeline": {
+                "stackLabel": "Technologie"
+            }
+        }
+    },
+    "pages": {
+        "mainPage": {
+            "hero": {
+                "prompt": "whoami",
+                "promptOutput": "frontend vývojář · React",
+                "role": "Franta Novák · frontend vývojář · Brno",
+                "titleLine2": "s Reactem.",
+                "subtitle": "Teď mířím za hranice prohlížeče.",
+                "lead": "React je můj základ. S AI agenty jako parťáky se posouvám do backendu a Linuxu rychleji, než bych zvládl sám.",
+                "availability": {
+                    "openToWork": "Otevřený novým nabídkám"
+                },
+                "cta": "Ozvěte se",
+                "stackLabel": "Hlavní technologie",
+                "titleLine1_one": "rok",
+                "titleLine1_few": "roky",
+                "titleLine1_other": "let"
+            },
+            "experience": {
+                "label": "01 / Praxe",
+                "now": "dosud",
+                "jobs": {
+                    "job-3": {
+                        "role": "Medior Frontend Developer",
+                        "summary": "Vývojář v React platformním týmu"
+                    },
+                    "job-2": {
+                        "role": "Frontend vývojář",
+                        "summary": "Vývoj aplikace pro správu IoT senzorů"
+                    },
+                    "job-1": {
+                        "role": "Frontend vývojář",
+                        "summary": "Správa webových stránek, následně práce v jednom z produktových týmů"
+                    }
+                },
+                "before": {
+                    "period": "Před {{year}}",
+                    "title": "Online marketing",
+                    "summary": "Analytika, e-mailové kampaně, koordinace kampaní a samostatné vedení projektů.",
+                    "link": "Víc v sekci O mně"
+                },
+                "title_one": "{{yearsWord, capitalize}} rok dostávám kód na produkci.",
+                "title_few": "{{yearsWord, capitalize}} roky dostávám kód na produkci.",
+                "title_other": "{{yearsWord, capitalize}} let dostávám kód na produkci."
+            },
+            "projects": {
+                "label": "02 / Projekty",
+                "title": "Co stavím mimo práci.",
+                "intro": "Pracovní projekty bohužel sdílet nemohu. Tyhle jsou moje, takže se klidně podívejte do kódu.",
+                "perimeter": {
+                    "groupLabel": "Soukromí a bezpečnost napříč všemi projekty",
+                    "label": "soukromí a bezpečnost",
+                    "scope": "· napříč všemi projekty",
+                    "scopeLong": "· napříč všemi projekty, včetně tohoto webu",
+                    "linkTitle": "Jak vyvíjím s ohledem na soukromí",
+                    "linkSubtitle": "Všechny projekty výše i tento web.",
+                    "body": "Soukromí a bezpečnost nejsou samostatný projekt. Je to moje preference, kterou zabudovávám do všeho, co dělám."
+                }
+            },
+            "about": {
+                "label": "03 / O mně",
+                "title": "Než jsem začal programovat, byl jsem markeťák.",
+                "body": "Začínal jsem v online marketingu: Google Analytics, e-mailové kampaně, koordinace spuštění a samostatné vedení projektů. Tyhle dovednosti si nesu stále s sebou. Proto se často ptám <em>„jak to budeme měřit?“</em>, nebo <em>„bude to zákazníkovi jasné?“</em> než otevřu editor. Nejsem nerd, co jen sedí za počítačem, ale rozumím si i s produkťáky, analytiky i UXáky.",
+                "facts": {
+                    "linux": {
+                        "label": "Linux",
+                        "value": "Už mnoho let používám jako hlavní systém Ubuntu. Postupně se zlepšuju se v praci s terminálem a v porozumění nejrůznějším pokročilějším linuxovým konceptům. Píšu si vlastni cronjoby, hraju s nastavením a snažím se používat Linux s důrazem na bezpečnost."
+                    },
+                    "learning": {
+                        "label": "Učím se",
+                        "value": "Zatím jsem vyvíjel hlavně v Reactu, ale chtěl bych se posunout dál, mimo prohlížeč. Moje první meta, na které teď pracuji, je ovládnout Python. Je to takový mezikrok směrem do backendu a dále..."
+                    },
+                    "offTheClock": {
+                        "label": "Po práci",
+                        "value": "Rád se toulám po lesích. Kdysi jsem došel až do Santiaga de Compostela."
+                    },
+                    "languages": {
+                        "label": "Jazyky",
+                        "value": "Čeština (rodilý mluvčí), angličtina (C1)"
+                    }
+                },
+                "photo": {
+                    "placeholderLabel": "[FOTO]",
+                    "alt": "Fotografie: Franta",
+                    "caption": "To jsem já, teší mě.",
+                    "enlarge": "Zvětšit fotografii",
+                    "dialogLabel": "Fotografie: Franta"
+                }
+            },
+            "contact": {
+                "label": "04 / Kontakt",
+                "title": "Pojďme si promluvit.",
+                "body": "Žiju v Brně. Preferuji hybridní nebo full-remote úvazek.",
+                "linkedin": "Napište mi na LinkedIn",
+                "github": "GitHub"
+            }
+        },
+        "projectPage": {
+            "labels": {
+                "fields": {
+                    "type": "Typ",
+                    "status": "Stav",
+                    "stack": "Technologie",
+                    "links": "Odkazy"
+                },
+                "links": {
+                    "demo": "Živá ukázka",
+                    "source": "Zdrojový kód"
+                },
+                "status": {
+                    "inProgress": "Rozpracováno",
+                    "done": "Hotovo"
+                },
+                "sections": {
+                    "whatItIs": "Co to je",
+                    "focus": "Na co jsem se zaměřil",
+                    "inUse": "Jak se používá dnes",
+                    "whoDidWhat": "Kdo co dělal",
+                    "learned": "Co jsem se naučil"
+                },
+                "roles": {
+                    "ai": "AI",
+                    "me": "Já"
+                },
+                "screens": "Snímky obrazovky",
+                "moreProjects": "Další projekty",
+                "next": "Další · {{current}} / {{total}}",
+                "backToProjects": "Zpět na všechny projekty"
+            },
+            "projects": {
+                "moje-hory": {
+                    "card": {
+                        "kind": "01 · Aplikace v Angularu",
+                        "title": "Moje Hory",
+                        "summary": "Deník výstupů na na nejrůznější kopce v Čechách s GPS trasami, galeriemi a statistikami. První větší projekt, na kterém jsem si vyzkoušel Angular.",
+                        "mediaLabel": "Snímek obrazovky: aplikace Moje Hory",
+                        "mediaCaption": "Moje Hory - Angular"
+                    },
+                    "detail": {
+                        "prompt": "cat moje-hory",
+                        "lead": "Deník výstupů na kopce v Čechách a moje první appka v Angularu",
+                        "type": "Vlastní projekt, sólo",
+                        "whatItIs": "Deník mých výstupů: fotogalerie, GPS trasy a roční statistiky.",
+                        "focus": "Pochopit základy práce s Angularem. Objevil jsem, jak se používají signály a observables pro práci se statem a asynchronní operace. Základem appky je interaktivní mapa, díky níž jsem se naučil ovládat knihovnu Leaflet.",
+                        "inUse": "Zapisuju do ní své výstupy. Nejvíc aktivní jsem zatím byl v roce 2025.",
+                        "ai": "Většinu kódu napsal Claude podle mých specifikací. Velmi pomohl také s vizuální podobou a wireframy.",
+                        "me": "Architektura, design systém a pravidla pro agenty. Refactoring klíčových features podle toho, jak jsem appku reálně používal.",
+                        "learned": [
+                            "Spoustu věcí zajímavého o Angularu.",
+                            "Fotogalerii jsem několikrát refactoroval. Klíčové pro mě bylo postavit ji co nejvíce s ohledem na soukromí mých dat. Nakonec jsem doiteroval k řešení pomocí zahashovaných souborů na serveru."
+                        ],
+                        "screens": [
+                            {
+                                "caption": "Hlavní mapa s detailem hory",
+                                "label": "Snímek obrazovky: Hlavní mapa s detailem hory"
+                            },
+                            {
+                                "caption": "Detail hory",
+                                "label": "Snímek obrazovky: Detail hory"
+                            },
+                            {
+                                "caption": "Roční statistiky",
+                                "label": "Snímek obrazovky: Roční statistiky"
+                            }
+                        ]
+                    }
+                },
+                "self-hosted": {
+                    "card": {
+                        "kind": "02 · Infrastruktura",
+                        "title": "Tenhle web na vlastním serveru",
+                        "summary": "Žádný Vercel, žádná magie. Ubuntu VPS, který si sám nastavuju a spravuju, od zabezpečení SSH po obnovu TLS certifikátů.",
+                        "mediaLabel": "Výstup terminálu: stav nginx a doba běhu serveru"
+                    },
+                    "detail": {
+                        "prompt": "cat self-hosted",
+                        "lead": "Nechci být jen frontend vývojář, ale chci rozumět procesu tvorby webu end-to-end. Chci mít zároveň svůj server plně pod kontrolou a učit se skrze něj i věci týkající se správy procesů a uživatelů v unixovém prostředí.",
+                        "type": "Devops",
+                        "whatItIs": "Místo jednoduchého deploye přes Vercel nebo sdíleného hostingu, který by mi spravoval provider, jsem zvolil svůj vlastní soukromý server",
+                        "focus": "Ovládnutí základů deploye na VPS s důrazem na best practices v kyberbezpečnosti",
+                        "inUse": "Pokud čtete tento web, znamená to, že VPS stále používám",
+                        "ai": "AI byla mým tutorem a provedla mě celým procesem.",
+                        "me": "Každý krok, který jsem provedl s AI, jsem si pak zkusil udělat znovu sám. ",
+                        "learned": [
+                            "Je to snažší, než se na první pohled zdá",
+                            "Ďábel je v detailu - vždy se snažím přemýšlet, jaká dvířka musím nechat otevřená a která je lepší zavřít (např. úplně zakázat roota, whitelistovat jen 80 a 443 porty, banovat bot traffic)",
+                            "Baví mě to!"
+                        ],
+                        "screens": [
+                            {
+                                "caption": "[OBRAZOVKA · 1]",
+                                "label": "Zástupný snímek obrazovky: první obrazovka"
+                            },
+                            {
+                                "caption": "[OBRAZOVKA · 2]",
+                                "label": "Zástupný snímek obrazovky: druhá obrazovka"
+                            },
+                            {
+                                "caption": "[OBRAZOVKA · 3]",
+                                "label": "Zástupný snímek obrazovky: třetí obrazovka"
+                            }
+                        ]
+                    }
+                },
+                "agent-rules": {
+                    "card": {
+                        "kind": "03 · Workflow",
+                        "title": "Pravidla pro AI agenty",
+                        "summary": "Jak držím Claude Code a GitHub Copilot na uzdě.",
+                        "mediaLabel": "Strom složek repozitáře s pravidly pro agenty"
+                    },
+                    "detail": {
+                        "prompt": "cat agent-rules",
+                        "lead": "Nechci nechat LLM nástrojům volnou ruku. Pokud je to možné, pouštím je v sandbox módu.",
+                        "type": "AI devops",
+                        "whatItIs": "Sada pravidel, instrukcí a hooků, kterými omezuji práva AI agentů.",
+                        "focus": "Hlavním cílem je zabránit prompt-injection útokům a znemožnit, aby LLM modely běžící v cloudu logovaly moje osobní soubory, případně se dostaly do částí mého systému, v kterých nemají co dělat.",
+                        "inUse": "Zdaleka není hotovo. Je to živý projekt a učím se za pochodu",
+                        "ai": "AI mi radila, jak moje představy přenést do konkrétních položek nastavení",
+                        "me": "Nastavoval jsem a manuálně testoval správnost nastavení",
+                        "learned": [
+                            "Je obtížné najít kompromis mezi bezpečností a funkčností. Příliš těsná pravidla udělala z AI nástrojů bezzubá klikátka.",
+                            "Některé moje představy o tom, co je bezpečné nastavení, AI při konzultacích roztrhala na kusy. Často mi totiž chyběla představivost, jak lze konkrétní restrikci obejít.",
+                            "Moje současné nastavení je pouhé minimum, které chci dále rozširovat"
+                        ],
+                        "screens": [
+                            {
+                                "caption": "[OBRAZOVKA · 1]",
+                                "label": "Zástupný snímek obrazovky: první obrazovka"
+                            },
+                            {
+                                "caption": "[OBRAZOVKA · 2]",
+                                "label": "Zástupný snímek obrazovky: druhá obrazovka"
+                            },
+                            {
+                                "caption": "[OBRAZOVKA · 3]",
+                                "label": "Zástupný snímek obrazovky: třetí obrazovka"
+                            }
+                        ]
+                    }
+                },
+                "three-glasses": {
+                    "card": {
+                        "kind": "04 · Koncept · Produktový design",
+                        "title": "Three Glasses",
+                        "summary": "Koncept to-do aplikace, kde je vaše vytížení jako kuličky ve sklenici. Uvidíte, že je plná, dřív než kývnete na další úkol.",
+                        "mediaLabel": "Snímek obrazovky: Three Glasses",
+                        "mediaCaption": "Snímek obrazovky: Three Glasses"
+                    },
+                    "detail": {
+                        "prompt": "cat three-glasses",
+                        "lead": "Trochu jiný přístup k todo aplikaci",
+                        "type": "Koncept",
+                        "whatItIs": "Jednoduchá appka, kterou teď testuji sám na sobě",
+                        "focus": "Nápad na tuhle vlastně  „todo aplikaci naruby“  mě napadl na jednom výletě do přírody. Chtěl jsem si ověřit, jestli to bude fungovat.",
+                        "inUse": "Používám ji denně. Zapisuji si do ní především úkoly, které nemají konkretní datum splnění.",
+                        "ai": "Heavy lifting - vizuální prototyp, wireframe i design. Následně implementaci v kodu prakticky od A do Z.",
+                        "me": "Používám, testuji, rozšiřuji.",
+                        "learned": [
+                            "Claude umí skvěle pokrýt celé flow - od nápadu, přes design po implementaci v kódu"
+                        ],
+                        "screens": [
+                            {
+                                "caption": "[OBRAZOVKA · 1]",
+                                "label": "Zástupný snímek obrazovky: první obrazovka"
+                            },
+                            {
+                                "caption": "[OBRAZOVKA · 2]",
+                                "label": "Zástupný snímek obrazovky: druhá obrazovka"
+                            },
+                            {
+                                "caption": "[OBRAZOVKA · 3]",
+                                "label": "Zástupný snímek obrazovky: třetí obrazovka"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "privacyByDesignPage": {
+            "label": "soukromí a bezpečnost · napříč všemi projekty",
+            "title": "Soukromí a bezpečnost",
+            "lead": "Není to samostatný projekt. Je to návyk, který ovlivňuje, jak stavím každý z nich.",
+            "whereLabel": "Kde se to projevuje",
+            "protects": "Chrání: {{what}}",
+            "items": {
+                "moje-hory": {
+                    "title": "Moje hory",
+                    "what": "Moje fotky z túr",
+                    "body": "Fotky jsou na serveru jen v zašifrované podobě. Web sestavuju lokálně a dešifrují se v prohlížeči až po zadání passphrase, kterou znám jen já. Originály nikdy neleží v cloudu."
+                },
+                "self-hosted": {
+                    "title": "Server",
+                    "what": "Samotný server",
+                    "body": "Bezpečnostní základ VPS jsem si navrhl sám. Jen SSH klíče, firewall, automatické aktualizace, TLS. Neběží nic, co běžet nemusí."
+                },
+                "agent-rules": {
+                    "title": "Práce AI agentů",
+                    "what": "Soubory na mém počítači a klíče k službám",
+                    "body": "Moji agenti běží v sanboxu. Nemají přístup, kam ho nutně nepotřebují. Někdy obětuji trochu komfortu za větší bezpečí mých dat."
+                },
+                "this-website": {
+                    "title": "Obsah tohoto webu",
+                    "what": "Moje osobní údaje",
+                    "body": "Agenti, kteří postavili a udržují tento web, nemají přístup k lokalizačním klíčům. Nevidí tudíž reálný obsah, ale jen boilerplate. Skutečná textace lezi bokem v privátní repu a konzumuje se přes api."
+                }
+            },
+            "tradeoff": {
+                "label": "Kompromis",
+                "title": "Je to pomalejší. Stojí to za to.",
+                "costLabel": "Co to stojí",
+                "costs": [
+                    "Krok navíc při sestavení",
+                    "Passphrase k zapamatování",
+                    "Funkce, které vynechám"
+                ],
+                "getLabel": "Co tím získám",
+                "gets": [
+                    "Data pod mou kontrolou",
+                    "Méně toho, co může uniknout",
+                    "Pokaždé se něco naučím"
+                ]
+            }
+        },
+        "contrastReportPage": {
+            "prompt": "contrast-check --standard wcag22",
+            "title": "Report kontrastu barev",
+            "lead": "Všechny dvojice textu a barev na tomto webu v obou vzhledech, změřené podle WCAG 2.2, aktuálního doporučení W3C. Cíl: úroveň AA všude, AAA všude, kde to design dovolí.",
+            "summary": {
+                "pairsChecked": "Kontrolováno dvojic",
+                "passAA": "Splňuje AA",
+                "passAAA": "Splňuje AAA",
+                "checkedOn": "Zkontrolováno {{date}} · dekorativní rámečky nejsou v součtu"
+            },
+            "thresholds": {
+                "title": "Prahové hodnoty",
+                "caption": "Minimální kontrastní poměry podle typu obsahu",
+                "columns": {
+                    "content": "Obsah",
+                    "criterion": "Kritérium",
+                    "aa": "AA",
+                    "aaa": "AAA"
+                },
+                "criterion": "SC {{criterion}}",
+                "notApplicable": "n/a",
+                "rows": {
+                    "text": {
+                        "label": "Běžný text"
+                    },
+                    "large": {
+                        "label": "Velký text",
+                        "hint": "≥ 24 px, nebo ≥ 18,66 px tučně"
+                    },
+                    "ui": {
+                        "label": "Ikony, prvky rozhraní"
+                    }
+                }
+            },
+            "verdict": {
+                "title": "Závěr",
+                "aaAllPass": "Úroveň AA splňují všechny dvojice.",
+                "aaSomeFail": "Úroveň AA nesplňují všechny dvojice.",
+                "bodyAllAaa": "Veškerý hlavní text a odstavce splňují v obou vzhledech i AAA.",
+                "bodyNotAllAaa": "Ne všechen hlavní text a odstavce zatím splňují AAA.",
+                "missesAaa": "Na AAA nedosahuje: {{list}}."
+            },
+            "pairs": {
+                "title": "Všechny dvojice",
+                "caption": "Dvojice barev ve vzhledu „{{theme}}“ a jejich kontrastní poměry",
+                "themeOption": "{{name}} · {{count}}",
+                "darkTheme": "Tmavý vzhled",
+                "lightTheme": "Světlý vzhled",
+                "columns": {
+                    "sample": "Ukázka",
+                    "usage": "Kde se používá",
+                    "colors": "Barvy",
+                    "type": "Typ",
+                    "ratio": "Poměr",
+                    "aa": "AA",
+                    "aaa": "AAA"
+                },
+                "colors": "{{foreground}} na {{background}}",
+                "kinds": {
+                    "text": "Běžný text",
+                    "large": "Velký text",
+                    "ui": "Ikona / prvek rozhraní",
+                    "decorative": "Dekorativní"
+                },
+                "badges": {
+                    "pass": "Splňuje",
+                    "fail": "Nesplňuje",
+                    "notMet": "Nesplněno",
+                    "decorative": "Dekorativní",
+                    "notApplicable": "n/a",
+                    "levelPass": "{{level}} splňuje",
+                    "levelFail": "{{level}} nesplňuje",
+                    "levelNotMet": "{{level}} nesplněno",
+                    "decorativeNotRequired": "Dekorativní · nevyžaduje se"
+                },
+                "usage": {
+                    "bodyText": "Hlavní text",
+                    "bodyTextOnCards": "Hlavní text na kartách",
+                    "buttonLabelsInCards": "Popisky tlačítek v kartách",
+                    "secondaryText": "Sekundární text",
+                    "secondaryTextOnCards": "Sekundární text na kartách",
+                    "stackChips": "Štítky technologií",
+                    "metaLabels": "Data a meta popisky",
+                    "metaLabelsOnCards": "Meta popisky na kartách",
+                    "placeholderLabels": "Popisky zástupných obrázků",
+                    "sectionLabels": "Popisky sekcí, prompt",
+                    "promptInTerminal": "Prompt v terminálových blocích",
+                    "pathInPrompt": "Cesta v promptu",
+                    "pathInTerminal": "Cesta v terminálových blocích",
+                    "terminalText": "Text v terminálu",
+                    "terminalSecondary": "Sekundární text v terminálu",
+                    "primaryButtonLabel": "Popisek hlavního tlačítka",
+                    "activeLanguageToggle": "Aktivní přepínač jazyka",
+                    "heroNumeral": "Velká číslice v úvodu",
+                    "arrowIcons": "Ikony šipek v tlačítkách",
+                    "openToWorkDot": "Tečka dostupnosti",
+                    "statusDot": "Tečka stavu (projekt)",
+                    "borders": "Rámečky a oddělovače",
+                    "cardBorders": "Rámečky karet",
+                    "insetText": "Text ve vložených panelech",
+                    "insetSecondary": "Sekundární text ve vložených panelech",
+                    "roleAi": "Popisek „AI“ ve vložených panelech",
+                    "roleMe": "Popisek „Já“ ve vložených panelech",
+                    "perimeter": "Rámeček soukromí a bezpečnosti (čárkovaný)"
+                }
+            },
+            "footer": "Poměry jsou spočítané vzorcem relativní svítivosti podle WCAG 2.2."
+        },
+        "notFoundPage": {
+            "title": "Stránka nenalezena",
+            "body": "Na této adrese nic není. Možná se stránka přesunula, nebo je odkaz s překlepem.",
+            "home": "Zpět na úvod"
+        }
+    },
+    "other": {
+        "meta": {
+            "title_one": "Franta · {{yearsWord}} rok s Reactem",
+            "title_few": "Franta · {{yearsWord}} rok s Reactem",
+            "title_other": "Franta · {{yearsWord}} let s Reactem",
+            "description_one": "Frontend vývojář z Brna. {{yearsWord, capitalize}} rok s Reactem, teď i za hranicemi prohlížeče.",
+            "description_few": "Frontend vývojář z Brna. {{yearsWord, capitalize}} roky s Reactem, teď i za hranicemi prohlížeče.",
+            "description_other": "Frontend vývojář z Brna. {{yearsWord, capitalize}} let s Reactem, teď i za hranicemi prohlížeče."
+        },
+        "titles": {
+            "project": "{{title}} · Franta",
+            "contrastReport": "Report kontrastu barev · Franta",
+            "notFound": "Stránka nenalezena · Franta",
+            "privacyByDesign": "Soukromí a bezpečnost · Franta"
+        }
+    }
+}

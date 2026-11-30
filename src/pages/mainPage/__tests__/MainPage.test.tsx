@@ -2,7 +2,7 @@ import { screen, waitFor, within } from '@testing-library/react';
 import i18n from 'i18next';
 
 import { fetchProfilePhoto } from '@/apis/profileApi';
-import { projectSlugs } from '@/config/content';
+import { getProjectSlugs } from '@/config/content';
 import { MainPage } from '@/pages/mainPage/MainPage';
 import { renderWithProviders } from '@/test/renderWithProviders';
 import { calculateYearsOfPraxis } from '@/utils/calculateYearsOfPraxis';
@@ -72,9 +72,14 @@ describe('MainPage', () => {
         const t = i18n.getFixedT('en');
 
         const titles = screen.getAllByRole('heading', { level: 3 }).map((h) => h.textContent);
-        expect(projectSlugs).toEqual(['moje-hory', 'self-hosted', 'agent-rules', 'three-glasses']);
+        expect(getProjectSlugs()).toEqual([
+            'moje-hory',
+            'self-hosted',
+            'agent-rules',
+            'three-glasses',
+        ]);
         expect(titles.slice(-4)).toEqual(
-            projectSlugs.map((slug) => t(`pages.projectPage.projects.${slug}.card.title`)),
+            getProjectSlugs().map((slug) => t(`pages.projectPage.projects.${slug}.card.title`)),
         );
     });
 

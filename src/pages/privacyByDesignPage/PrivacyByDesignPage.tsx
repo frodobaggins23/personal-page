@@ -5,7 +5,7 @@ import { BackToProjectsLink } from '@/components/backToProjectsLink/BackToProjec
 import { Container } from '@/components/container/Container';
 import { Prompt } from '@/components/prompt/Prompt';
 import { SectionLabel } from '@/components/sectionHeading/SectionLabel';
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { PrivacyItem } from '@/pages/privacyByDesignPage/PrivacyItem';
 import { TradeOff } from '@/pages/privacyByDesignPage/TradeOff';
@@ -26,9 +26,9 @@ export function PrivacyByDesignPage() {
             >
                 <div className="flex min-w-0 flex-col gap-4 lg:flex-[999_1_560px] lg:gap-5 lg:self-center">
                     <Prompt
-                        user={commonContent.brand.promptUser}
-                        path={commonContent.brand.projectsPath}
-                        command={commonContent.privacyByDesign.prompt}
+                        user={getCommonContent().brand.promptUser}
+                        path={getCommonContent().brand.projectsPath}
+                        command={getCommonContent().privacyByDesign.prompt}
                         className="text-fg-subtle lg:hidden"
                     />
                     <div className="hidden items-center gap-2.5 font-mono text-[0.8125rem] text-accent-ink lg:flex">
@@ -59,7 +59,7 @@ export function PrivacyByDesignPage() {
                     {t(`${base}.whereLabel`)}
                 </SectionLabel>
                 <ul className="m-0 flex list-none flex-col p-0 lg:border-b lg:border-line">
-                    {commonContent.privacyByDesign.items.map((item, index) => (
+                    {getCommonContent().privacyByDesign.items.map((item, index) => (
                         <PrivacyItem
                             key={item.id}
                             index={String(index + 1).padStart(2, '0')}

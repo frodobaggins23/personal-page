@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 
-import { commonContent } from '@/config/content';
+import { getCommonContent } from '@/config/content';
 
 export function Logo() {
     const { t } = useTranslation();
@@ -15,7 +15,7 @@ export function Logo() {
             <span aria-hidden="true" className="text-accent-ink">
                 ~/
             </span>
-            <span aria-hidden="true">{commonContent.brand.handle}</span>
+            <span aria-hidden="true">{getCommonContent().brand.handle}</span>
             <span
                 aria-hidden="true"
                 className="cursor-blink ml-0.75 h-4.25 w-2 bg-accent lg:h-4.75 lg:w-2.25"

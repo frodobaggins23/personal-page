@@ -1,10 +1,23 @@
-import common from '@/locales/common.json';
 import type { CommonContent, ProjectCommon, ProjectSlug } from '@/types/content';
 
-export const commonContent = common as CommonContent;
+let commonContent: CommonContent | null = null;
 
-export const projectSlugs: ProjectSlug[] = commonContent.projects.map((project) => project.slug);
+/** Called once by `loadContent` before the first render. */
+export function setCommonContent(content: CommonContent): void {
+    commonContent = content;
+}
+
+export function getCommonContent(): CommonContent {
+    if (!commonContent) {
+        throw new Error('Common content is not loaded yet; call loadContent() before rendering.');
+    }
+    return commonContent;
+}
+
+export function getProjectSlugs(): ProjectSlug[] {
+    return getCommonContent().projects.map((project) => project.slug);
+}
 
 export function findProject(slug: string | undefined): ProjectCommon | undefined {
-    return commonContent.projects.find((project) => project.slug === slug);
+    return getCommonContent().projects.find((project) => project.slug === slug);
 }

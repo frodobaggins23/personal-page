@@ -2,6 +2,7 @@ import { expect, test as base } from '@playwright/test';
 
 // Smoke tests: the app opens, the main page renders, navigation is clickable and every
 // route opens. Any uncaught error or console error during a test fails it.
+// Content comes from the real dev API (`/api/dev/*`, proxied to localhost:3000), so it must run.
 const test = base.extend<{ failOnBrowserErrors: void }>({
     failOnBrowserErrors: [
         async ({ page }, use) => {
@@ -14,13 +15,6 @@ const test = base.extend<{ failOnBrowserErrors: void }>({
             });
             // Fixed language keeps the assertions independent of the browser locale.
             await page.addInitScript(() => localStorage.setItem('language', 'en'));
-            // No API server runs in the smoke tests; any image stands in for the profile photo.
-            await page.route('**/api/*/profile', (route) =>
-                route.fulfill({
-                    path: 'public/images/projects/moje_hory_thumb.webp',
-                    contentType: 'image/webp',
-                }),
-            );
 
             await use();
 
