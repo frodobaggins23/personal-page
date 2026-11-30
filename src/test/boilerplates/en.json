@@ -469,7 +469,9 @@
                     "insetSecondary": "Secondary text in inset panels",
                     "roleAi": "\"AI\" labels in inset panels",
                     "roleMe": "\"Me\" labels in inset panels",
-                    "perimeter": "Privacy and security border (dashed)"
+                    "perimeter": "Privacy and security border (dashed)",
+                    "dotGrid": "Dot grid in place of screenshots",
+                    "dotGridSpot": "Highlighted dots under the mouse"
                 }
             },
             "footer": "Ratios are computed using the relative luminance formula from WCAG 2.2."

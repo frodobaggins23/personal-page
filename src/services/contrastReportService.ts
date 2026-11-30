@@ -40,6 +40,8 @@ export type UsageId =
     | 'borders'
     | 'cardBorders'
     | 'perimeter'
+    | 'dotGrid'
+    | 'dotGridSpot'
     | 'insetText'
     | 'insetSecondary'
     | 'roleAi'
@@ -317,6 +319,8 @@ export const PAIR_DEFINITIONS: readonly PairDefinition[] = [
         themes: ['light'],
     },
     { id: 'perimeter', foreground: 'perimeter', background: 'bg', kind: 'decorative' },
+    { id: 'dotGrid', foreground: 'line', background: 'surface', kind: 'decorative' },
+    { id: 'dotGridSpot', foreground: 'accent', background: 'surface', kind: 'decorative' },
 ];
 
 export const THEMES: readonly Theme[] = ['dark', 'light'];

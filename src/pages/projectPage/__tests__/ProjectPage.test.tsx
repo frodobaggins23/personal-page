@@ -57,6 +57,16 @@ describe('ProjectPage', () => {
         );
     });
 
+    it('has no screenshots section for a project without its own screenshots', () => {
+        renderRoute('/projects/self-hosted');
+        const t = i18n.getFixedT('en');
+
+        expect(
+            screen.queryByRole('list', { name: t(`${base}.labels.screens`) }),
+        ).not.toBeInTheDocument();
+        expect(screen.queryByRole('img')).not.toBeInTheDocument();
+    });
+
     it('links "Next" to the following project and wraps around after the last one', () => {
         renderRoute('/projects/moje-hory');
         expect(screen.getByRole('link', { name: nextLinkName('02', '04') })).toHaveAttribute(

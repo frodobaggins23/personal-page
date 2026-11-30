@@ -469,7 +469,9 @@
                     "insetSecondary": "Sekundární text ve vložených panelech",
                     "roleAi": "Popisek „AI“ ve vložených panelech",
                     "roleMe": "Popisek „Já“ ve vložených panelech",
-                    "perimeter": "Rámeček soukromí a bezpečnosti (čárkovaný)"
+                    "perimeter": "Rámeček soukromí a bezpečnosti (čárkovaný)",
+                    "dotGrid": "Tečková mřížka místo snímků obrazovky",
+                    "dotGridSpot": "Zvýrazněné tečky pod myší"
                 }
             },
             "footer": "Poměry jsou spočítané vzorcem relativní svítivosti podle WCAG 2.2."

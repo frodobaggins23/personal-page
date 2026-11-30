@@ -6,6 +6,7 @@ import { Container } from '@/components/container/Container';
 import { ProjectHero } from '@/components/projectHero/ProjectHero';
 import { ProjectOverview } from '@/components/projectOverview/ProjectOverview';
 import { ProjectScreens } from '@/components/projectScreens/ProjectScreens';
+import { ProjectScreensFiller } from '@/components/projectScreens/ProjectScreensFiller';
 import { findProject, getCommonContent } from '@/config/content';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { NotFoundPage } from '@/pages/notFoundPage/NotFoundPage';
@@ -37,6 +38,7 @@ function ProjectContent({ slug }: { slug: string }) {
     const screens = (
         t(`${detail}.screens`, { returnObjects: true }) as { caption: string; label: string }[]
     ).map((screen, screenIndex) => ({ ...screen, src: project.screens?.[screenIndex] }));
+    const hasOwnScreens = (project.screens?.length ?? 0) > 0;
     const learned = t(`${detail}.learned`, { returnObjects: true }) as string[];
 
     const linkItems = [
@@ -73,7 +75,11 @@ function ProjectContent({ slug }: { slug: string }) {
                     },
                 }}
             />
-            <ProjectScreens screens={screens} groupLabel={t(`${base}.labels.screens`)} />
+            {hasOwnScreens ? (
+                <ProjectScreens screens={screens} groupLabel={t(`${base}.labels.screens`)} />
+            ) : (
+                <ProjectScreensFiller />
+            )}
             <ProjectOverview
                 idPrefix="overview"
                 sections={[
