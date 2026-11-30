@@ -11,8 +11,20 @@ Design: "Night trail" (see `docs/blueprint/`, gitignored). Accessibility target:
 ```sh
 nvm use          # Node 24, from .nvmrc
 npm install
+cp .env.example .env   # VITE_APP_ENV=dev or prod
 npm run dev      # http://localhost:5173
 ```
+
+## API
+
+Data that is not part of the build (the profile photo) comes from the API server on the same
+domain. Every request is a `GET /api/{VITE_APP_ENV}/{slug}` through `apiGet` in
+`src/apis/apiClient.ts`; endpoint wrappers (e.g. `src/apis/profileApi.ts`) only add the slug.
+
+- `VITE_APP_ENV` (`dev` | `prod`) is read from `.env`, or from `process.env` when building on
+  the server. `npm run dev` and `npm run build` fail if it is missing or invalid.
+- Requests use relative URLs. The Vite dev server proxies `/api` to `http://localhost:3000`;
+  in production nginx (or the backend) serves `/api` on the same domain.
 
 ## Scripts
 
@@ -46,7 +58,8 @@ renders, the navigation works on desktop and mobile, and every route opens. Run 
   placeholder to fill in before going live. Links with placeholder URLs render as `#`.
 - Settings: `src/config/siteConfig.ts` → `IT_START_DATE` (`mm-yyyy`, drives the years of React
   everywhere) and `IS_OPEN_TO_WORK` (shows or hides the availability badge).
-- Images: screenshots and the photo are `ImagePlaceholder`s until real files exist.
+- Images: screenshots are bundled from `public/images/`; the profile photo is fetched from the
+  API. `ImagePlaceholder` stands in while a file is missing or the photo is loading.
 - Colors: `src/styles/theme.css` is the single source of tokens. The contrast report
   (`/accessibility`) measures them at runtime; when you add, rename or remove a color token,
   update `PAIR_DEFINITIONS` in `src/services/contrastReportService.ts`.
@@ -63,6 +76,10 @@ server {
 
     location / {
         try_files $uri $uri/ /index.html;
+    }
+
+    location /api/ {
+        proxy_pass http://127.0.0.1:3000;   # the API server
     }
 
     location /assets/ {

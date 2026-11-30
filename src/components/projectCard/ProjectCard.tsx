@@ -6,7 +6,7 @@ import { TerminalBlock } from '@/components/terminalBlock/TerminalBlock';
 import { findProject } from '@/config/content';
 import type { ProjectSlug } from '@/types/content';
 
-import { ProjectImage } from '../projectImage/ProjectImage';
+import { ContentImage } from '../contentImage/ContentImage';
 
 const THUMB_WIDTH = 547;
 const THUMB_HEIGHT = 306;
@@ -31,7 +31,7 @@ export function ProjectCard({ slug }: ProjectCardProps) {
     return (
         <article className="flex w-full flex-col overflow-hidden rounded-card border border-card-border bg-surface shadow-card lg:rounded-card-lg">
             {media.kind === 'image' ? (
-                <ProjectImage
+                <ContentImage
                     src={media.thumb}
                     alt={mediaLabel}
                     width={THUMB_WIDTH}

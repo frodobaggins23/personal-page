@@ -14,6 +14,13 @@ const test = base.extend<{ failOnBrowserErrors: void }>({
             });
             // Fixed language keeps the assertions independent of the browser locale.
             await page.addInitScript(() => localStorage.setItem('language', 'en'));
+            // No API server runs in the smoke tests; any image stands in for the profile photo.
+            await page.route('**/api/*/profile', (route) =>
+                route.fulfill({
+                    path: 'public/images/projects/moje_hory_thumb.webp',
+                    contentType: 'image/webp',
+                }),
+            );
 
             await use();
 

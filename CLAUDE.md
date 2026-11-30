@@ -36,10 +36,12 @@ src/
   pages/        one folder per route: mainPage, projectPage, privacyByDesignPage,
                 contrastReportPage, notFoundPage
                 (page-specific sections and subcomponents are nested in the page folder)
+  apis/         apiClient (generic GET /api/{env}/{slug}), endpoint wrappers (profileApi)
   services/     localizationService (i18next setup), contrastReportService (WCAG math + CSS probing)
-  hooks/        useLanguage, useTheme, useYearsOfPraxis, useDocumentTitle
+  hooks/        useLanguage, useTheme, useYearsOfPraxis, useDocumentTitle, useProfilePhoto
   utils/        pure helpers (calculateYearsOfPraxis, setLanguage, setColorTheme, numberToWords, ...)
-  config/       siteConfig (code constants), content (typed access to common.json), navigation
+  config/       siteConfig (code constants), content (typed access to common.json), navigation,
+                appEnv (VITE_APP_ENV, validated)
   locales/      cs.json, en.json, common.json
   styles/       theme.css (the single source of design tokens)
   types/        shared types

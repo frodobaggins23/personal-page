@@ -1,5 +1,5 @@
+import { ContentImage } from '@/components/contentImage/ContentImage';
 import { ImagePlaceholder } from '@/components/imagePlaceholder/ImagePlaceholder';
-import { ProjectImage } from '@/components/projectImage/ProjectImage';
 
 export interface ProjectScreen {
     caption: string;
@@ -40,7 +40,7 @@ export function ProjectScreens({ screens, groupLabel }: ProjectScreensProps) {
                     }`}
                 >
                     {screen.src ? (
-                        <ProjectImage
+                        <ContentImage
                             src={screen.src}
                             alt={screen.label}
                             {...imageSize}

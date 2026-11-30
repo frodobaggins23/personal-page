@@ -1,6 +1,7 @@
-import { screen, within } from '@testing-library/react';
+import { screen, waitFor, within } from '@testing-library/react';
 import i18n from 'i18next';
 
+import { fetchProfilePhoto } from '@/apis/profileApi';
 import { projectSlugs } from '@/config/content';
 import { MainPage } from '@/pages/mainPage/MainPage';
 import { renderWithProviders } from '@/test/renderWithProviders';
@@ -8,6 +9,8 @@ import { calculateYearsOfPraxis } from '@/utils/calculateYearsOfPraxis';
 import { numberToWords } from '@/utils/numberToWords';
 
 const mockConfig = vi.hoisted(() => ({ isOpenToWork: true }));
+
+vi.mock('@/apis/profileApi', () => ({ fetchProfilePhoto: vi.fn() }));
 
 vi.mock('@/config/siteConfig', () => ({
     IT_START_DATE: '01-2019',
@@ -34,6 +37,10 @@ describe('MainPage', () => {
         // Only Date is faked: the years of praxis read the clock, user-event still needs timers.
         vi.useFakeTimers({ toFake: ['Date'] });
         vi.setSystemTime(NOW);
+        // jsdom has no object URLs.
+        URL.createObjectURL = vi.fn(() => 'blob:profile');
+        URL.revokeObjectURL = vi.fn();
+        vi.mocked(fetchProfilePhoto).mockResolvedValue(new Blob(['photo']));
     });
 
     afterEach(() => {
@@ -110,7 +117,42 @@ describe('MainPage', () => {
         ).not.toBeInTheDocument();
     });
 
-    it('opens the photo overlay from the photo button', async () => {
+    it('shows a placeholder in the photo button while the photo loads', () => {
+        vi.mocked(fetchProfilePhoto).mockReturnValue(new Promise(() => {}));
+        renderWithProviders(<MainPage />);
+        const t = i18n.getFixedT('en');
+
+        const button = screen.getByRole('button', { name: t(`${base}.about.photo.enlarge`) });
+
+        expect(within(button).getByRole('img')).not.toHaveAttribute('src');
+        expect(within(button).getByText(t(`${base}.about.photo.placeholderLabel`))).toBeVisible();
+    });
+
+    it('shows the fetched profile photo in the photo button', async () => {
+        renderWithProviders(<MainPage />);
+        const t = i18n.getFixedT('en');
+
+        const button = screen.getByRole('button', { name: t(`${base}.about.photo.enlarge`) });
+
+        await waitFor(() =>
+            expect(within(button).getByRole('img')).toHaveAttribute('src', 'blob:profile'),
+        );
+    });
+
+    it('keeps the placeholder when the photo cannot be loaded', async () => {
+        const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+        vi.mocked(fetchProfilePhoto).mockRejectedValue(new Error('offline'));
+        renderWithProviders(<MainPage />);
+        const t = i18n.getFixedT('en');
+
+        await waitFor(() => expect(warn).toHaveBeenCalled());
+
+        const button = screen.getByRole('button', { name: t(`${base}.about.photo.enlarge`) });
+        expect(within(button).getByText(t(`${base}.about.photo.placeholderLabel`))).toBeVisible();
+        warn.mockRestore();
+    });
+
+    it('opens the photo overlay with the fetched photo', async () => {
         const { default: userEvent } = await import('@testing-library/user-event');
         renderWithProviders(<MainPage />);
         const t = i18n.getFixedT('en');
@@ -119,8 +161,10 @@ describe('MainPage', () => {
             screen.getByRole('button', { name: t(`${base}.about.photo.enlarge`) }),
         );
 
-        expect(
-            screen.getByRole('dialog', { name: t(`${base}.about.photo.dialogLabel`) }),
-        ).toBeInTheDocument();
+        const dialog = screen.getByRole('dialog', { name: t(`${base}.about.photo.dialogLabel`) });
+        await waitFor(() =>
+            expect(within(dialog).getByRole('img')).toHaveAttribute('src', 'blob:profile'),
+        );
+        expect(fetchProfilePhoto).toHaveBeenCalledTimes(1);
     });
 });
